@@ -9,3 +9,6 @@ node_modules
 test/.build
 
 .superpowers/
+.playwright-mcp/
+.test-build/
+agent/
